@@ -79,8 +79,9 @@
 		<dc:contributor id="artist">Albertus Verhoesen</dc:contributor>
 		<meta property="file-as" refines="#artist">Verhoesen, Albertus</meta>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Dave Maddock</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Maddock, Dave</meta>
+		<dc:contributor id="transcriber-1">David Maddock</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Maddock, David</meta>
+		<meta property="schema:alternateName" refines="#transcriber-1">Dave Maddock</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Josephine Paolucci</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Paolucci, Josephine</meta>
@@ -100,8 +101,8 @@
 		<dc:contributor id="transcriber-7">Eric Lehtonen</dc:contributor>
 		<meta property="file-as" refines="#transcriber-7">Lehtonen, Eric</meta>
 		<meta property="role" refines="#transcriber-7" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-8">Chris Hapka</dc:contributor>
-		<meta property="file-as" refines="#transcriber-8">Hapka, Chris</meta>
+		<dc:contributor id="transcriber-8">Christopher Hapka</dc:contributor>
+		<meta property="file-as" refines="#transcriber-8">Hapka, Christopher</meta>
 		<meta property="role" refines="#transcriber-8" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-9">Distributed Proofreaders</dc:contributor>
 		<meta property="file-as" refines="#transcriber-9">Distributed Proofreaders</meta>
